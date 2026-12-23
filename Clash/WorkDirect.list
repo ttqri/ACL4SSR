@@ -2,7 +2,10 @@
 
 # Work internal
 DOMAIN-KEYWORD,naver
-DOMAIN-KEYWORD,\bline\b
+DOMAIN-SUFFIX,line.me
+DOMAIN-SUFFIX,linecorp.com
+DOMAIN-SUFFIX,line-apps.com
+DOMAIN-SUFFIX,line-scdn.net
 DOMAIN-KEYWORD,works
 DOMAIN-KEYWORD,nfra.io
 # image assets
