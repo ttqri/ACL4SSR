@@ -6,7 +6,7 @@ DOMAIN-SUFFIX,94mt.cc
 
 
 # PikPack (mypikpak.com covered upstream by ProxyGFWlist)
-DOMAIN,mypikpak.net
+DOMAIN-SUFFIX,mypikpak.net
 
 # Finance
 DOMAIN-KEYWORD,xiaoyinsi
