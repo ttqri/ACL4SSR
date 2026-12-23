@@ -6,7 +6,7 @@ DOMAIN-SUFFIX,line.me
 DOMAIN-SUFFIX,linecorp.com
 DOMAIN-SUFFIX,line-apps.com
 DOMAIN-SUFFIX,line-scdn.net
-DOMAIN-KEYWORD,works
+DOMAIN-SUFFIX,worksmobile.com
 DOMAIN-KEYWORD,nfra.io
 # image assets
 DOMAIN-KEYWORD,dthumb-priv
@@ -18,5 +18,3 @@ DOMAIN-SUFFIX,music.163.com
 # Zoom
 DOMAIN-SUFFIX,zoom.us
 DOMAIN-SUFFIX,zoomgov.com
-DOMAIN-SUFFIX,zpns.zoom.us
-DOMAIN-SUFFIX,cloud.zoom.us

@@ -1,20 +1,12 @@
 # Proxy for self usage
 
-DOMAIN-SUFFIX,missav.com
 DOMAIN-SUFFIX,634.tv
 DOMAIN-SUFFIX,91fc.cc
 DOMAIN-SUFFIX,94mt.cc
 
 
-# Pikpack full match domain
-DOMAIN,mypikpak.com
-DOMAIN,user.mypikpak.com
+# PikPack (mypikpak.com covered upstream by ProxyGFWlist)
 DOMAIN,mypikpak.net
-
-# VPN
-DOMAIN-KEYWORD,socloud
-DOMAIN-KEYWORD,ikuuu
-IP-CIDR,43.132.225.172/32,no-resolve
 
 # Finance
 DOMAIN-KEYWORD,xiaoyinsi
@@ -23,13 +15,6 @@ DOMAIN-KEYWORD,brookstradingcourse
 DOMAIN-KEYWORD,mediadelivery
 DOMAIN-SUFFIX,b-cdn.net
 DOMAIN-SUFFIX,addtoany.com
-
-# AI tools
-DOMAIN-SUFFIX,monica.so
-DOMAIN-SUFFIX,ttsreader.com
-DOMAIN-SUFFIX,gpt.ge
-DOMAIN-KEYWORD,tabbit
-DOMAIN-KEYWORD,immersivetranslate
 
 # assets
 DOMAIN-SUFFIX,logo.dev
@@ -40,5 +25,4 @@ DOMAIN-KEYWORD,fscdn
 # Others
 DOMAIN-SUFFIX,trello.com
 DOMAIN-SUFFIX,atlassian.com
-DOMAIN-SUFFIX,v1.mk
 

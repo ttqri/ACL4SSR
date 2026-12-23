@@ -1,0 +1,14 @@
+# Proxy rules shared by home and office
+
+# VPN / subscription sites
+DOMAIN-KEYWORD,socloud
+DOMAIN-KEYWORD,ikuuu
+DOMAIN-SUFFIX,yznb.org
+IP-CIDR,43.132.225.172/32,no-resolve
+
+# AI tools
+DOMAIN-SUFFIX,monica.so
+DOMAIN-SUFFIX,ttsreader.com
+DOMAIN-SUFFIX,gpt.ge
+DOMAIN-KEYWORD,tabbit
+DOMAIN-KEYWORD,immersivetranslate
