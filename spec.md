@@ -41,7 +41,7 @@
 |---|---|---|
 | Google / YouTube | 默认**走代理**（📹 油管视频默认「🚀 节点选择」） | 默认**DIRECT**（📹 油管视频、📢 谷歌、📢 谷歌🇨🇳 组首选 DIRECT） |
 | 国内域名 | 交给后面的 `ChinaDomain` 直连 | `ChinaDomain` 在 Office ini 里指向 `🦜 工作代理`（公司出口在海外，绕节点反而更快） |
-| 中国 IP 兜底 | `ChinaIp` 与 `GEOIP,CN` 均被注释（2024-12-28 主动关闭）；只留 `ChinaIpV6`/`ChinaDomain`/`ChinaCompanyIp`/`Download` | `GEOIP,CN` 启用作为直连兜底 |
+| 中国 IP 兜底 | `ChinaIp` 仍注释；`GEOIP,CN` 在 `FINAL` 前启用为直连兜底（2026-12-23 重新开启，用于吸收 NAS 上 qBittorrent 的 BT 对端流量） | `GEOIP,CN` 启用作为直连兜底 |
 | GoogleCN | 并入「🎯 全球直连」 | 单独成组「📢 谷歌🇨🇳」 |
 | 奈飞 | 无「奈飞节点」组（2024-10 删除），统一进「🎥 奈飞视频」 | 无奈飞规则 |
 | 公司内网 | 无 | naver / LINE（`line.me`、`linecorp.com`、`line-apps.com`、`line-scdn.net`）/ LINE WORKS（`worksmobile.com`）/ nfra.io 在 `WorkDirect` 直连 |
