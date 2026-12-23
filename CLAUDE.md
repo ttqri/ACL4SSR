@@ -18,7 +18,7 @@
 1. 在 list 对应分类注释下追加：`DOMAIN-SUFFIX`（含子域）/ `DOMAIN`（精确）/ `DOMAIN-KEYWORD`（子串，不支持正则）/ `IP-CIDR,...,no-resolve`。
 2. 改之前确认目标域名没被另一份 list 抢先命中——两份 ini 的代理/直连先后顺序相反，见 `spec.md`「匹配顺序」。
 3. ini 中 `ruleset=` 的组名必须与 `custom_proxy_group=` 逐字一致，否则规则静默失效。
-4. 改完 push 到 `ttqri/master`，再在 OpenClash 里刷新对应订阅才生效（subconverter 可能有缓存）。
+4. 改完 push 到 `ttqri/master`，再在 OpenClash 里刷新对应订阅才生效。当前转换由 NAS 上的自建 subconverter 完成（无缓存），刷新即拿到最新规则；部署细节见 homelab 仓库 `network/代理与DNS.md`。
 
 ## 3. 同步上游
 
