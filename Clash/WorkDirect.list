@@ -7,6 +7,9 @@ DOMAIN-SUFFIX,linecorp.com
 DOMAIN-SUFFIX,line-apps.com
 DOMAIN-SUFFIX,line-scdn.net
 DOMAIN-SUFFIX,worksmobile.com
+DOMAIN-SUFFIX,worksmobile.net
+DOMAIN-SUFFIX,worksapis.com
+DOMAIN-SUFFIX,works.do
 DOMAIN-KEYWORD,nfra.io
 # image assets
 DOMAIN-KEYWORD,dthumb-priv

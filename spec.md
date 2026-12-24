@@ -44,7 +44,7 @@
 | 中国 IP 兜底 | `ChinaIp` 仍注释；`GEOIP,CN` 在 `FINAL` 前启用为直连兜底（2026-12-23 重新开启，用于吸收 NAS 上 qBittorrent 的 BT 对端流量） | `GEOIP,CN` 启用作为直连兜底 |
 | GoogleCN | 并入「🎯 全球直连」 | 单独成组「📢 谷歌🇨🇳」 |
 | 奈飞 | 无「奈飞节点」组（2024-10 删除），统一进「🎥 奈飞视频」 | 无奈飞规则 |
-| 公司内网 | 无 | naver / LINE（`line.me`、`linecorp.com`、`line-apps.com`、`line-scdn.net`）/ LINE WORKS（`worksmobile.com`）/ nfra.io 在 `WorkDirect` 直连 |
+| 公司内网 | 无 | naver / LINE（`line.me`、`linecorp.com`、`line-apps.com`、`line-scdn.net`）/ LINE WORKS（`worksmobile.com`、`worksmobile.net`、`worksapis.com`、`works.do`）/ nfra.io 在 `WorkDirect` 直连 |
 | PT 默认 | 「DIRECT」（2026-12-23 改回：PT tracker 直连，避免站点看到机场共享 IP） | 「🚀 节点选择」 |
 
 ## 匹配顺序
